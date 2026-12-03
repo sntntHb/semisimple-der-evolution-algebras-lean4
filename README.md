@@ -3,6 +3,8 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4215](https://img.shields.io/badge/unsolved--science-PR%20%234215-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4215)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24786383.svg)](https://doi.org/10.5281/zenodo.24786383)
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24786382.svg)](https://doi.org/10.5281/zenodo.24786382)
 
 This repository resolves **Conjecture 5 (`\label{c:so}`, *Semisimple derivation algebras*)** of Ivan Kaygorodov, Cándido Martín González, and Antonio Viruel, *Evolution algebras: a survey of results and a list of open problems* ([arXiv:2610.22248](https://arxiv.org/abs/2610.22248)):
 

@@ -1,0 +1,26 @@
+{
+  "title": "Semisimple Derivation Algebras of Finite-Dimensional Evolution Algebras (Resolution of Conjecture 5 of arXiv:2610.22248 in Lean 4)",
+  "upload_type": "software",
+  "description": "Self-contained Lean 4 (v4.36.0, zero external imports) formalization and exact rational verification proving Conjecture 5 (\\label{c:so}) of Kaygorodov, Martin Gonzalez, and Viruel (arXiv:2610.22248): over an algebraically closed field of characteristic 0, every semisimple derivation algebra Der(A) of a finite-dimensional evolution algebra A is isomorphic to a direct sum of orthogonal Lie algebras so(m_i) with m_i >= 3.",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "evolution algebras",
+    "derivation algebra",
+    "semisimple Lie algebra",
+    "orthogonal Lie algebra",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    }
+  ]
+}

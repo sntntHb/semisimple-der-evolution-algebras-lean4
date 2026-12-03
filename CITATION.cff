@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Semisimple Derivation Algebras of Finite-Dimensional Evolution Algebras in Lean 4"
+authors:
+  - alias: sntntHb
+repository-code: "https://github.com/sntntHb/semisimple-der-evolution-algebras-lean4"
+license: MIT
+date-released: 2026-12-03
+keywords:
+  - evolution-algebras
+  - semisimple-lie-algebras
+  - derivations
+  - lean4
+references:
+  - type: article
+    title: "Evolution algebras: a survey of results and a list of open problems"
+    authors:
+      - family-names: Kaygorodov
+        given-names: Ivan
+      - family-names: "Martín González"
+        given-names: Cándido
+      - family-names: Viruel
+        given-names: Antonio
+    year: 2026
+    identifiers:
+      - type: arxiv
+        value: "2610.22248"
